@@ -1,0 +1,23 @@
+# ABC Technologies Company Policy
+
+1. General Conduct
+Employees and users must adhere to professional standards.
+
+2. Refund Policy
+- Refunds can be requested within 30 days of purchase for an annual subscription.
+- Monthly subscriptions are not eligible for a refund unless there is a billing error.
+- All refund requests require Human Approval and will be reviewed by the Billing department.
+
+3. Subscription Cancellation
+- Users can cancel their subscription at any time.
+- Cancellations take effect at the end of the current billing cycle.
+- Immediate cancellations with data deletion require Human Approval.
+
+4. Account Closure
+- Account closures are permanent.
+- Closing an account requires Human Approval to ensure all outstanding invoices are cleared.
+- Data is retained for 90 days after closure for compliance reasons.
+
+5. Compensation
+- In case of prolonged service outages (over 24 hours), customers may be eligible for compensation in the form of service credits.
+- All compensation requests require Human Approval.

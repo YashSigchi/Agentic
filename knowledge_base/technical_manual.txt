@@ -1,0 +1,25 @@
+# ABC Technologies Technical Manual
+
+1. Installation
+To install the ABC Technologies desktop client:
+- Download the installer from the portal.
+- Run the setup.exe (Windows) or .dmg (Mac).
+- Follow the on-screen instructions.
+- Ensure you have at least 500MB of free disk space.
+
+2. Login Issues
+If you cannot log in:
+- Clear your browser cache.
+- Ensure CAPS lock is off.
+- If the issue persists, request a password reset from the Account department.
+
+3. Application Crashes
+If the application crashes, specifically when uploading a file:
+- Ensure the file is not larger than 50MB.
+- Check that the file format is supported (.pdf, .docx, .csv).
+- Update to the latest version (v2.4.1). This version includes a patch for the file upload memory leak.
+
+4. Configuration
+To configure API webhooks:
+- Navigate to Settings -> Integrations.
+- Add your payload URL and secret key.

@@ -1,0 +1,18 @@
+# ABC Technologies Pricing Guide
+
+1. Basic Plan
+- Cost: $10 / month
+- Features: Essential business management tools, single user access, community support.
+
+2. Pro Plan
+- Cost: $29 / month
+- Features: Advanced analytics, up to 5 users, priority email support, custom reporting.
+
+3. Enterprise Plan
+- Cost: $99 / month
+- Features: Unlimited users, dedicated account manager, API access, 24/7 phone support, custom integrations.
+
+Billing:
+- Annual subscriptions receive a 20% discount.
+- Payments are processed via Stripe.
+- Invoices are generated automatically on the 1st of every month.

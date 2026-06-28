@@ -1,0 +1,16 @@
+# ABC Technologies FAQ
+
+Q: How do I reset my password?
+A: You can request a password reset link from the login page, or ask our Account management specialist.
+
+Q: How do I update my profile?
+A: Go to Dashboard -> Profile -> Edit Details. 
+
+Q: How do I activate my account?
+A: Click the activation link sent to your registered email address.
+
+Q: How do I deactivate my account temporarily?
+A: Account deactivation can be done in the settings menu. Reactivation is possible at any time.
+
+Q: Where can I find my invoices?
+A: Invoices are located in the Billing section of your dashboard.
